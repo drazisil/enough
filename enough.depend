@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1796885476 source:/data/Code/enough/main.cpp
+	<SDL3/SDL.h>
+	<SDL3/SDL_main.h>
+
